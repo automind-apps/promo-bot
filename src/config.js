@@ -1,7 +1,8 @@
-import 'dotenv/config';
 import { z } from 'zod';
 
-// Schema: zod valida E coage tipos (string "true" -> boolean true, etc).
+// O .env.dev é carregado pelo Node via --env-file nos scripts do package.json
+// (feature nativa a partir do Node 20.6). Aqui só VALIDAMOS o que já está em
+// process.env, usando zod. Zod coage tipos (string "true" -> boolean true, etc).
 const Schema = z.object({
   OPENAI_API_KEY: z.string().min(10, 'OPENAI_API_KEY ausente ou inválida'),
 
