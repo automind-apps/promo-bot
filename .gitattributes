@@ -1,0 +1,17 @@
+# Normaliza todo arquivo de texto pra LF no repositório.
+# Git converte pra CRLF no checkout no Windows se autocrlf estiver ligado,
+# mas o repo sempre guarda LF (padrão da indústria em projetos Node).
+* text=auto eol=lf
+
+# Garante LF em arquivos onde ele importa (interpretadores, parsers rígidos)
+*.js    text eol=lf
+*.json  text eol=lf
+*.sql   text eol=lf
+*.md    text eol=lf
+
+# Arquivos binários — sem conversão nenhuma
+*.db    binary
+*.wal   binary
+*.shm   binary
+*.png   binary
+*.jpg   binary

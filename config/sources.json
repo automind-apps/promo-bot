@@ -1,0 +1,8 @@
+[
+  {
+    "name": "dev-json",
+    "type": "json-file",
+    "path": "config/ofertas-dev.json",
+    "janelaHoras": 6
+  }
+]
